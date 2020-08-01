@@ -25,7 +25,7 @@ There are 2 ways of installing ARM GCC on Linux based systems (Ubuntu as an exam
 
 ***
 
-#Setting up Serial converter with Ubuntu
+# Setting up Serial converter with Ubuntu
 
 	* Go to Superuser mode and do the following
 	* https://www.youtube.com/watch?v=DXgvaibDJzo
