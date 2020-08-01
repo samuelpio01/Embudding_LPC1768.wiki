@@ -34,4 +34,5 @@ There are 2 ways of installing ARM GCC on Linux based systems (Ubuntu as an exam
 
 * Install lpc21isp module into your system. (sudo apt install lpc21isp)
 * lpc21isp -control -bin ./filename.bin /dev/ttyUSB0 38400 12000
+* https://www.youtube.com/watch?v=5TQLv97_bz0  -> Can be used as reference
 NOTE: To automate the flashing/downloading of code into the target we have integrated this command into the makefile
